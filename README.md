@@ -1,4 +1,4 @@
-![header](imagename.png)
+![header](readmeimage.png)
 
 ---
 
@@ -11,5 +11,3 @@
 - 인공지능
 
 입니다.
-
-수정은 잘 되는 지 커밋해볼게요 테스트
