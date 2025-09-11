@@ -22,7 +22,7 @@
 | Jeju | 675883 | 1.3 |
 | Sejong | 365309 | 0.7 |
 
-# COVID-19 New Cases by Region
+# Korean COVID-19 New Cases by Region
 
  - Total new cases: 1714
 

@@ -47,7 +47,7 @@ print()  # 빈 줄
 # -------------------------
 # 코로나 신규 확진자 통계 출력 (마크다운 형식)
 # -------------------------
-print("# COVID-19 New Cases by Region\n")  # 큰 제목
+print("# Korean COVID-19 New Cases by Region\n")  # 큰 제목
 print(" - Total new cases:", sum_covid, "\n")  # 총 신규 확진자 소제목
 # 테이블 헤더
 print("| Region | New Cases | Cases per 1M people |")
