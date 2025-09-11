@@ -50,4 +50,4 @@ print("| Region | New Cases | Ratio (%) | New Cases / 1M |")
 print("| ------ | --------- | --------- | --------------- |")
 for idx, cases in enumerate(n_covid):
     ratio = cases / sum_covid * 100  # 전국 대비 비율 계산
-    print("| %s | %d | %.1f | %.2f |" % (regions[idx], cases, ratio, norm_covid[idx]))
+    print("| %s | %d | %.1f | %.1f |" % (regions[idx], cases, ratio, norm_covid[idx]))
