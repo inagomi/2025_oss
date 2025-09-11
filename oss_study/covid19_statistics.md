@@ -26,22 +26,22 @@
 
  - Total new cases: 1714
 
-| Region | New Cases | Cases per 1M people |
-| ------ | --------- | ------------------- |
-| Seoul | 644 | 67.43 |
-| Gyeongi | 529 | 39.10 |
-| Busan | 38 | 11.31 |
-| Gyeongnam | 29 | 8.73 |
-| Incheon | 148 | 50.37 |
-| Gyeongbuk | 28 | 10.65 |
-| Daegu | 41 | 17.13 |
-| Chungnam | 62 | 29.27 |
-| Jeonnam | 23 | 12.51 |
-| Jeonbuk | 27 | 15.06 |
-| Chungbuk | 27 | 16.90 |
-| Gangwon | 33 | 21.48 |
-| Daejeon | 16 | 11.00 |
-| Gwangju | 40 | 27.74 |
-| Ulsan | 20 | 17.79 |
-| Jeju | 5 | 7.40 |
-| Sejong | 4 | 10.95 |
+| Region | New Cases | Ratio (%) | New Cases / 1M |
+| ------ | --------- | --------- | --------------- |
+| Seoul | 644 | 37.6 | 67.43 |
+| Gyeongi | 529 | 30.9 | 39.10 |
+| Busan | 38 | 2.2 | 11.31 |
+| Gyeongnam | 29 | 1.7 | 8.73 |
+| Incheon | 148 | 8.6 | 50.37 |
+| Gyeongbuk | 28 | 1.6 | 10.65 |
+| Daegu | 41 | 2.4 | 17.13 |
+| Chungnam | 62 | 3.6 | 29.27 |
+| Jeonnam | 23 | 1.3 | 12.51 |
+| Jeonbuk | 27 | 1.6 | 15.06 |
+| Chungbuk | 27 | 1.6 | 16.90 |
+| Gangwon | 33 | 1.9 | 21.48 |
+| Daejeon | 16 | 0.9 | 11.00 |
+| Gwangju | 40 | 2.3 | 27.74 |
+| Ulsan | 20 | 1.2 | 17.79 |
+| Jeju | 5 | 0.3 | 7.40 |
+| Sejong | 4 | 0.2 | 10.95 |
